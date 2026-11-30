@@ -1,6 +1,6 @@
 # Mengyu Han — Macintosh Portfolio
 
-Live homepage: https://amory0709.github.io/
+[Homepage](https://amory0709.github.io/) · [Interactive portfolio](https://amory0709.github.io/myProfolio/)
 
 Interactive Macintosh portfolio based on [MyPortfolioTemplates](https://github.com/Amory0709/MyPortfolioTemplates). Click a floppy to explore a project, then open its interactive page inside the CRT. Scroll to zoom; the résumé icon opens Mengyu Han's Chinese and English résumés with language switching, preview and download.
 
@@ -10,7 +10,7 @@ Phones preserve the desktop 3D composition: the computer stays centered and stat
 
 Edit [`macintosh-portfolio/config.json`](macintosh-portfolio/config.json) to change profile details, links, résumé files, project descriptions, thumbnails and floppy colors. See the [template documentation](macintosh-portfolio/README.md) for all options.
 
-The root `index.html` shares runtime files with `/macintosh-portfolio/` through a base URL. Keep the two HTML entries synchronized when changing markup, retaining the root base tag. GitHub Actions deploys the repository from `master` with Git LFS enabled.
+The root `index.html` is the animated construction page. The portfolio is at `/myProfolio/` and shares runtime files with `/macintosh-portfolio/` through a base URL. Keep the portfolio entry and template synchronized when changing their markup, retaining the base tag in `myProfolio/index.html`. GitHub Actions deploys the repository from `master` with Git LFS enabled.
 
 The seven featured works run newest to oldest: WhatIf Studio, SLB 100 Family Day, MeshBVH X-Ray, 2024 IDPwD, Sound of Humanity, Electoral Map and BLUEbikes Availability. The `projects` array controls the disk order and previous/next navigation. 3D Editor is no longer featured. Public project directories remain available. Confidential project demos and their preview assets are excluded from the published site.
 

@@ -34,10 +34,10 @@ test('raycasting uses the fixed centered canvas regardless of disk scrolling', (
   }
 });
 
-test('root and subdirectory keep a fixed stage and a separate transparent disk-only hit region', () => {
+test('public portfolio entry and template keep a fixed stage and a separate transparent disk-only hit region', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-  const root = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
-  assert.equal(root.replace('  <base href="/macintosh-portfolio/" />\n', ''), html);
+  const entry = readFileSync(new URL('../../myProfolio/index.html', import.meta.url), 'utf8');
+  assert.equal(entry.replace('  <base href="/macintosh-portfolio/" />\n', ''), html);
   assert.ok(html.includes(`@media ${MOBILE_PAN_QUERY}`));
   assert.ok(html.includes('overflow-x: auto; overflow-y: hidden; touch-action: pan-x'));
   assert.ok(html.includes('id="sceneViewport"'));
