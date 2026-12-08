@@ -54,7 +54,7 @@ test('layout follows scene aspect ratio, including short landscape screens', () 
 
 // Changing available height must not change the physical desktop arrangement.
 test('short laptop layouts keep every disk grounded in the foreground', () => {
-  for (let count = 1; count <= 8; count++) {
+  for (let count = 1; count <= 9; count++) {
     const baseline = Array.from({ length: count }, (_, i) => diskPlacement(i, 'row', count));
     for (const [width, height] of [[1222, 780], [1280, 500], [1456, 640], [794, 265]]) {
       const placements = baseline.map((_, i) => diskPlacement(i, sceneLayout(width, height), count));

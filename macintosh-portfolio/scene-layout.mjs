@@ -13,7 +13,7 @@ export function sceneLayout(width, height) {
 
 export function diskPlacement(index, mode, count = 8) {
   const scale = mode === 'portrait' ? 0.30 : 0.26;
-  const columns = Math.min(4, count);
+  const columns = Math.min(Math.max(4, Math.ceil(count / 2)), count);
   const rowCount = Math.min(columns, count - Math.floor(index / columns) * columns);
   const position = mode === 'portrait'
     ? new THREE.Vector3((index % columns - (rowCount - 1) / 2) * 0.39, scale / 2, index < columns ? 1.35 : 2.2)

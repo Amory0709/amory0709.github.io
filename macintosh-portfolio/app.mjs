@@ -1,5 +1,5 @@
-import { loadConfig, applyConfig } from './configuration.mjs?v=8';
-import { HeroView } from './hero.mjs?v=39';
+import { loadConfig, applyConfig } from './configuration.mjs?v=9';
+import { HeroView } from './hero.mjs?v=40';
 import { ResumeView } from './resume.mjs?v=5';
 import { setSceneLoadState } from './scene-loading.mjs';
 

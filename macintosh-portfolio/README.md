@@ -32,7 +32,7 @@ python3 -m http.server 4173 --bind 127.0.0.1
 | `navigation` | 默认 `[]`；仅添加真实存在的页面，最多 6 项 |
 | `footer.text` | 完整版权文案；非空时优先使用，不会随姓名自动变化 |
 | `footer.note` | `footer.text` 为空时，追加到自动生成的版权文字后 |
-| `projects` | 1-8 个作品，对应软盘数量与顺序 |
+| `projects` | 1-9 个作品，对应软盘数量与顺序 |
 | `screen` | 全局项目介绍字号、按钮文字和默认配图 |
 | `resume` | 简历图标、中英文 PDF、默认语言和下载名称 |
 

@@ -48,6 +48,26 @@
   },
   "projects": [
     {
+      "title": "Global Oil",
+      "date": "2026-12-08",
+      "color": "#0014dc",
+      "desc": "Explore oil wells on a 3D globe. Filter by country and year to see where wells were drilled, how deep they go, and how drilling activity changed over time.",
+      "link": "https://digitaltwins-oil.onrender.com/",
+      "screen": {
+        "textColor": "#000000",
+        "image": {
+          "src": "./assets/projects/global-oil.png",
+          "alt": "Global Oil globe with mapped wells and charts of well depth and annual completions",
+          "fit": "cover"
+        }
+      },
+      "embed": {
+        "enabled": true,
+        "width": 1300,
+        "height": 980
+      }
+    },
+    {
       "title": "Web History",
       "color": "#1565c0",
       "desc": "An interactive timeline of the Web — from Tim Berners-Lee's 1989 proposal at CERN to WebGPU in 2023. Play the story or browse milestones, people and primary sources.",

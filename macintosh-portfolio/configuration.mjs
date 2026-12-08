@@ -113,7 +113,7 @@ export function normalizeConfig(raw) {
     resume: { enabled: resume.enabled !== false, label: text(resume.label, 'resume.label', false, 30) || '简历 / CV', defaultLanguage: resume.defaultLanguage || 'zh', ...resumeFiles },
     screen,
     socials: links(raw.socials, 'socials', 5),
-    projects: list(raw.projects, 'projects', 8, 1).map((project, i) => {
+    projects: list(raw.projects, 'projects', 9, 1).map((project, i) => {
       const path = `projects[${i}]`;
       if (!project || typeof project !== 'object') throw new Error(`${path}: expected an object.`);
       const color = text(project.color, `${path}.color`, true);

@@ -18,7 +18,7 @@ const copy = () => ({ ...structuredClone(raw), navigation: [
 test('live disks and next/previous navigation follow newest-to-oldest project order', () => {
   const live = normalizeConfig(JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8')));
   assert.deepEqual(live.projects.map(p => p.title), [
-    'Web History', 'WhatIf Studio', 'SLB 100 Family Day', 'MeshBVH X-Ray',
+    'Global Oil', 'Web History', 'WhatIf Studio', 'SLB 100 Family Day', 'MeshBVH X-Ray',
     '2024 IDPwD', 'Sound of Humanity', 'Electoral Map', 'BLUEbikes Availability'
   ]);
   assert.equal(live.projects.find(p => p.title === 'SLB 100 Family Day').color, '#ffffff');
@@ -69,7 +69,7 @@ test('bad fields fail with a precise configuration path', () => {
     [x => { x.profile.email = 'not an email'; }, /profile.email/],
     [x => { x.projects[0].color = 'red'; }, /projects\[0\].color/],
     [x => { x.projects = []; }, /projects/],
-    [x => { x.projects.push(x.projects[0]); }, /projects/],
+    [x => { x.projects.push(x.projects[0], x.projects[0]); }, /projects/],
     [x => { x.navigation[0].href = 'javascript:alert(1)'; }, /navigation\[0\].href/]
   ]) {
     const source = copy(); mutate(source); assert.throws(() => normalizeConfig(source), expected);
@@ -115,8 +115,8 @@ test('project presentation inherits defaults and accepts independent artwork/typ
   assert.throws(()=>normalizeConfig(source),/image.src/);
 });
 
-test('one to eight projects have distinct, finite home positions in every layout', () => {
-  for (let count = 1; count <= 8; count++) for (const mode of ['portrait', 'row']) {
+test('one to nine projects have distinct, finite home positions in every layout', () => {
+  for (let count = 1; count <= 9; count++) for (const mode of ['portrait', 'row']) {
     const points = Array.from({ length: count }, (_, i) => diskPlacement(i, mode, count).position.toArray());
     assert.ok(points.flat().every(Number.isFinite));
     assert.equal(new Set(points.map(p => p.join(','))).size, count);
